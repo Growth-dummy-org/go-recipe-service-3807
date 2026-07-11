@@ -1,0 +1,4 @@
+/bin/
+*.exe
+recipe
+.DS_Store
